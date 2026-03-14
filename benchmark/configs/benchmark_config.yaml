@@ -1,0 +1,12 @@
+scale_mb: 500
+seed: 42
+s3_bucket: ${S3_BUCKET}    # loaded from env var at runtime
+phases:
+  A:
+    queries: [q01, q02, q03, q04, q05, q06, q07, q08, q09, q10]
+    repetitions: 5
+  B:
+    queries: [q11, q12, q13, q14, q15, q16, q17, q18, q19, q20]
+    repetitions: 3
+duckdb_threads: 4
+duckdb_memory_limit: "2GB"
